@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samir KO Restro | Italian Kitchen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="announcement">✦ A LITTLE TASTE OF ITALY · KALABANJAR ✦</div>
+
+<header>
+  <a class="logo" href="#home">SK <span>Samir KO<br><small>RESTRO · ITALIAN KITCHEN</small></span></a>
+  <button id="navToggle">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">Our Story</a>
+    <a href="#menu">Menu</a>
+    <a href="#offers">Offers</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reservation">Reservation</a>
+    <a href="#contact">Contact</a>
+    <button id="openCart">My Order 🛒</button>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="gold-text">AUTHENTIC FLAVOURS · BEAUTIFUL MOMENTS</p>
+    <h1>Good Food.<br><em>Great Memories.</em></h1>
+    <p>Experience Italian-inspired favourites, warm hospitality and unforgettable moments at Samir KO Restro.</p>
+    <a class="btn" href="#menu">EXPLORE MENU ↗</a>
+    <a class="btn secondary" href="#reservation">BOOK A TABLE</a>
+  </div>
+</section>
+
+<section class="highlights">
+  <div>⌂ <b>Our location</b><small>Barahakshetra-5, Kalabanjar</small></div>
+  <div>◷ <b>Opening hours</b><small>Daily · 10 AM – 12 AM</small></div>
+  <div>✆ <b>Contact us</b><small>9703922444</small></div>
+</section>
+
+<section class="section about" id="about">
+  <div class="about-img">
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="Restaurant dining">
+  </div>
+  <div>
+    <p class="gold-text">WELCOME TO OUR RESTAURANT</p>
+    <h2>A place to enjoy <em>every moment.</em></h2>
+    <p>Samir KO Restro is a welcoming Italian-inspired restaurant where delicious food meets warm hospitality.</p>
+    <p>From casual meals to special celebrations, we want every visit to become a beautiful memory.</p>
+    <h3 class="signature">Samir Thapaliya</h3>
+    <small>FOUNDER & OWNER</small>
+  </div>
+</section>
+
+<section class="section menu-section" id="menu">
+  <p class="gold-text">FRESHLY PREPARED FOR YOU</p>
+  <h2>Explore Our <em>Menu</em></h2>
+  <p class="muted">Find your favourite dish and add it to your order.</p>
+  <div class="menu-tools">
+    <div id="filters">
+      <button class="active" data-cat="All">All</button>
+      <button data-cat="Pizza">Pizza</button>
+      <button data-cat="Pasta">Pasta</button>
+      <button data-cat="Starters">Starters</button>
+      <button data-cat="Mains">Mains</button>
+      <button data-cat="Desserts">Desserts</button>
+      <button data-cat="Drinks">Drinks</button>
+    </div>
+    <input id="search" placeholder="Search dishes...">
+  </div>
+  <div class="menu-grid" id="menuGrid"></div>
+  <p class="muted note">Sample menu and NPR prices. Confirm the actual menu and prices before publishing.</p>
+</section>
+
+<section class="offer" id="offers">
+  <div>
+    <p class="gold-text">SPECIAL MOMENTS, SPECIAL FLAVOURS</p>
+    <h2>Make today <em>delicious.</em></h2>
+    <p>Ask our team about chef's recommendations, seasonal favourites and group dining.</p>
+    <a href="#menu" class="btn">DISCOVER THE MENU ↗</a>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <p class="gold-text">A FEAST FOR YOUR EYES</p>
+  <h2>Our <em>Gallery</em></h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=85" alt="Pizza">
+    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=85" alt="Pasta">
+    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=85" alt="Fresh food">
+    <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=800&q=85" alt="Dessert">
+  </div>
+  <p class="muted note">You can replace these sample photos with your own restaurant photos.</p>
+</section>
+
+<section class="reservation" id="reservation">
+  <div>
+    <p class="gold-text">YOUR TABLE IS WAITING</p>
+    <h2>Reserve your <em>moment.</em></h2>
+    <p>Planning a family meal or a special celebration? Send us a reservation request.</p>
+  </div>
+  <form id="reservationForm">
+    <h3>Book a table</h3>
+    <input name="name" placeholder="Your name" required>
+    <input name="phone" placeholder="Phone number" required>
+    <div class="two">
+      <input name="date" type="date" id="date" required>
+      <input name="time" type="time" required>
+    </div>
+    <select name="guests">
+      <option value="1">1 Guest</option><option value="2">2 Guests</option>
+      <option value="3">3 Guests</option><option value="4">4 Guests</option>
+      <option value="5">5 Guests</option><option value="6">6 Guests</option>
+      <option value="7+">7+ Guests</option>
+    </select>
+    <textarea name="notes" placeholder="Special requests (optional)"></textarea>
+    <button class="btn" type="submit">SEND RESERVATION ↗</button>
+    <small>Reservation is confirmed only after our reply.</small>
+  </form>
+</section>
+
+<section class="section reviews">
+  <p class="gold-text">GUEST EXPERIENCES</p>
+  <h2>Words from our <em>guests.</em></h2>
+  <div id="reviewList" class="review-grid"></div>
+  <form id="reviewForm" class="review-form">
+    <h3>Share your experience</h3>
+    <input name="name" placeholder="Your name" required>
+    <select name="rating">
+      <option value="5">★★★★★ Excellent</option>
+      <option value="4">★★★★☆ Great</option>
+      <option value="3">★★★☆☆ Good</option>
+      <option value="2">★★☆☆☆ Fair</option>
+      <option value="1">★☆☆☆☆ Poor</option>
+    </select>
+    <textarea name="comment" placeholder="Write your review..." required></textarea>
+    <button class="btn">SUBMIT REVIEW</button>
+    <small>Reviews are saved in this browser demo only.</small>
+  </form>
+</section>
+
+<section class="section faq">
+  <p class="gold-text">NEED TO KNOW?</p>
+  <h2>Frequently <em>Asked Questions</em></h2>
+  <details><summary>Do you offer delivery?</summary><p>Choose delivery in the order form. Availability and delivery charges will be confirmed by the restaurant.</p></details>
+  <details><summary>Can I order takeaway?</summary><p>Yes. Select takeaway in the order form and send your order through WhatsApp.</p></details>
+  <details><summary>Can I reserve a table?</summary><p>Yes. Fill in the reservation form and send your request through WhatsApp.</p></details>
+  <details><summary>Can I ask about food allergies?</summary><p>Please contact the restaurant directly before ordering so ingredients can be confirmed.</p></details>
+</section>
+
+<section class="contact" id="contact">
+  <div>
+    <p class="gold-text">COME VISIT US</p>
+    <h2>Good food.<br><em>Good company.</em></h2>
+    <p>Barahakshetra-5, Kalabanjar, Sunsari, Nepal</p>
+    <p>Daily · 10 AM – 12 AM</p>
+    <a class="btn" href="https://wa.me/9779703922444" target="_blank">WHATSAPP US ↗</a>
+    <a class="btn secondary" href="tel:+9779703922444">CALL US</a>
+    <p><a href="https://www.instagram.com/iamnotsamir_/" target="_blank">Instagram ↗</a></p>
+  </div>
+  <div class="contact-card">
+    <div class="logo-mark">SK</div>
+    <h3>Samir KO Restro</h3>
+    <p>Italian-inspired dining</p>
+    <hr>
+    <b>Owner</b><p>Samir Thapaliya</p>
+    <b>Contact</b><p>9703922444</p>
+    <b>Address</b><p>Barahakshetra-5, Kalabanjar</p>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">SK <span>Samir KO<br><small>RESTRO</small></span></div>
+  <p>Good food brings people together.</p>
+  <p>© <span id="year"></span> Samir KO Restro</p>
+  <button id="adminOpen">ADMIN DASHBOARD</button>
+</footer>
+
+<button id="cartButton" class="cart-button">🛒 My Order <span id="cartCount">0</span></button>
+
+<div class="modal" id="cartModal">
+  <div class="modal-box">
+    <button class="close" data-close="cartModal">×</button>
+    <h2>Your <em>Order</em></h2>
+    <div id="cartItems"></div>
+    <h3 id="total">Total: Rs. 0</h3>
+    <form id="orderForm">
+      <select id="orderType">
+        <option>Dine-in</option><option>Delivery</option><option>Takeaway</option>
+      </select>
+      <input id="customerName" placeholder="Your name" required>
+      <input id="customerPhone" placeholder="Phone number" required>
+      <input id="address" placeholder="Delivery address" class="hidden">
+      <textarea id="orderNotes" placeholder="Extra instructions (optional)"></textarea>
+      <button class="btn">SEND ORDER ON WHATSAPP ↗</button>
+    </form>
+    <small>WhatsApp opens with your order. The restaurant will confirm availability and final amount.</small>
+  </div>
+</div>
+
+<div class="modal" id="adminModal">
+  <div class="modal-box admin-box">
+    <button class="close" data-close="adminModal">×</button>
+    <p class="gold-text">LOCAL DEMO PANEL</p>
+    <h2>Admin <em>Dashboard</em></h2>
+    <p class="warning">Demo only: not password-secure and not connected to a shared database. Changes are saved only in this browser.</p>
+    <div class="admin-tabs">
+      <button data-tab="overview">Overview</button>
+      <button data-tab="menu">Menu editor</button>
+      <button data-tab="reviews">Reviews</button>
+    </div>
+    <div id="adminContent"></div>
+    <button id="resetData" class="btn secondary">RESET DEMO DATA</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
